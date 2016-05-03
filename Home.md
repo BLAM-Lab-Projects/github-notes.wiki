@@ -1,5 +1,13 @@
 Welcome to the github-notes wiki! See the menu on the right side for all topics.
 
+1. [What is git?](https://github.com/BLAM-Lab-Projects/github-notes/wiki/What-is-git%3F)
+2. [What is GitHub?](https://github.com/BLAM-Lab-Projects/github-notes/wiki/What-is-github%3F)
+3. [Setting up git](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Setting-up-git)
+4. [Creating a GitHub account](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Creating-a-Github-account)
+5. [Creating a repository](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Creating-a-repository)
+6. [Modifying an existing project](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Modifying-an-existing-project)
+7. [Common issues](https://github.com/blam-lab-projects/github-notes/wiki/Common-git-issues)
+
 Good links (repeated from the README:)
 
 1. https://try.github.io/levels/1/challenges/1 
