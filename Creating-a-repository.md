@@ -1,4 +1,4 @@
-To make a new repository (either from a new folder or existing one), make/create that folder, then
+To make a new repository (either from a new folder or existing one), make that folder (if it doesn't exist), then
 ```
 cd folder
 git init
