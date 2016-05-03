@@ -7,6 +7,7 @@ Welcome to the github-notes wiki! See the menu on the right side for all topics.
 5. [Creating a repository](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Creating-a-repository)
 6. [Modifying an existing project](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Modifying-an-existing-project)
 7. [Common issues](https://github.com/blam-lab-projects/github-notes/wiki/Common-git-issues)
+8. [Example projects](https://github.com/BLAM-Lab-Projects/github-notes/wiki/Example-projects)
 
 Good links (repeated from the README:)
 
