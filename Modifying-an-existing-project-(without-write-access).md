@@ -1,6 +1,6 @@
 If you aren't allowed as an administrator for a Github project, you'll *have* to request changes via pull requests. To do that, you would:
 
-1. Fork the Github repository (from the browser)
+1. Fork the Github repository. From the browser, navigate to the page for the repository and click 'fork' in the top right.
 2. Get a local version of the fork (`git clone <url>.git`)
 3. Check out a branch (good practice to not work on the master branch, use `git checkout -b <new branch>`)
 4. Commit changes to that branch (`git add ...`, `git commit ...`, `git push origin <branch>`)
